@@ -17,7 +17,7 @@ if (!clientId) {
 }
 
 const commands = [];
-const commandsPath = path.join("src", "commands");
+const commandsPath = path.join(__dirname, "src", "commands");
 
 if (!fs.existsSync(commandsPath)) {
   throw new Error("No src/commands directory found.");

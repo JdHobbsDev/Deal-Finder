@@ -1,8 +1,8 @@
 module.exports = {
-    name: 'ready',
+    name: 'clientReady',
     once: true,
     execute(client) {
         const status = `Placeholder Status`;
         client.user.setActivity(status);
     },
-};
+}
