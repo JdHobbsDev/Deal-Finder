@@ -12,7 +12,7 @@ function loadEconomy() {
 // save data
 function saveEconomy(data) {
     fs.writeFileSync(
-        economyPath,
+        economyData,
         JSON.stringify(data, null, 2)
     );
 }
