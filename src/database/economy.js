@@ -25,7 +25,8 @@ function getUser(userId) {
         economy[userId] = {
             wallet: 100,
             bank: 0,
-            lastDaily: 0
+            lastDaily: 0,
+            lastWork: 0,
         };
 
         saveEconomy(economy);
