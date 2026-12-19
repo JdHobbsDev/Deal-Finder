@@ -34,8 +34,18 @@ function getUser(userId) {
     return economy[userId];
 }
 
+// save user data
+function saveUser(userId, userData) {
+    const economy = loadEconomy();
+
+    economy[userId] = userData;
+
+    saveEconomy(economy);
+}
+
 module.exports = {
     loadEconomy,
     saveEconomy,
-    getUser
+    getUser,
+    saveUser
 }
